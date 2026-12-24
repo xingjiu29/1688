@@ -1,8 +1,8 @@
-#!name = 1688去广告
+#!name = 阿里巴巴去广告
 #!desc = 移除开屏广告、弹窗广告、首页与搜索P4P推广广告、大促横幅广告、埋点上报以及消息/采购车/商详看了又看/订单/我的页全部底部推荐瀑布流 支持自定义首页顶栏与分类频道、新人专享卡片、信息流你可能喜欢的、搜索框热词/发现/热搜榜、我的页限时福利及找工厂/工业品顶部卡片
 #!author = 杏九
 #!homepage = https://t.me/XinG9102
-#!icon = 
+#!icon = https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/19/68/a0/1968a03a-9968-6dc9-28e0-b647a836e81b/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
 #!tag = 去广告
 #!loon_version = 3.5.4(1028)
 
@@ -25,7 +25,8 @@ tab_hide_fashi = switch, true, false, tag=首页-隐藏频道「发饰/头饰」
 tab_hide_shouna = switch, true, false, tag=首页-隐藏频道「收纳防尘」, desc=开启后移除首页频道栏「收纳防尘」
 tab_hide_baodai = switch, true, false, tag=首页-隐藏频道「女士包袋」, desc=开启后移除首页频道栏「女士包袋」
 tab_hide_other = switch, true, false, tag=首页-隐藏其余动态频道, desc=开启后移除上述未列出的其他个性化推荐分类频道，保留「推荐」
-home_hide_newuser_card = switch, true, false, tag=首页-隐藏新人专享与0元拿样, desc=开启后移除首页「新人专享 / 0元拿样」卡片，保留下方「常逛频道」
+home_hide_newuser_card = switch, true, false, tag=首页-隐藏新人专享与0元拿样, desc=开启后移除首页「新人专享 / 0元拿样」卡片
+home_hide_doorway = switch, true, false, tag=首页-隐藏常逛频道, desc=开启后移除首页「常逛频道」（珠峰榜 / 哇噢定制 / 会员店）卡片
 home_hide_maybe_like = switch, true, false, tag=首页-隐藏信息流「你可能喜欢的」, desc=开启后移除首页商品流中穿插的「你可能喜欢的」四宫格卡片
 search_hide_hotword = switch, true, false, tag=搜索-隐藏搜索框滚动热词, desc=开启后移除首页、搜索页、找工厂与工业品搜索框内的默认滚动热词
 search_hide_discovery = switch, true, false, tag=搜索-隐藏搜索发现, desc=开启后移除搜索页「搜索发现」词条，保留历史搜索
@@ -62,7 +63,7 @@ DOMAIN, adashxgc.ut.taobao.com, REJECT
 ^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.cbu\.(?:global\.ads\.skan\.query|user\.movingline\.gateway)\/ reject-dict
 
 [Script]
-http-response ^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:taobao\.upp\.service\.gateway\/2\.0|alibaba\.cbu\.(?:rehoboam\.(?:getprotocol|taskinstance\.makedecision)|app\.(?:homepage\.(?:protocol|startup)|page\.protocol\.ssrgateway\/(?:1|2)\.0|workbench\.tpp))|alibaba\.(?:cybert\.getlayoutprotocols|wcs\.getpurecomponentdata)|1688\.(?:wirelesscenter\.recommend\.getpokerirecomcard|buyerservice\.promotion\.qomolangma\.card\.build|industry\.app\.homepage\.v5\.topcontrol)|relationrecommend\.wirelessrecommend\.recommend\/(?:1|2)\.0)\/ script-path=https://raw.githubusercontent.com/xingjiu29/1688/refs/heads/main/1688.js, requires-body=true, timeout=15, argument={home_hide_zgc,home_hide_gyp,tab_hide_maozi,tab_hide_shoushi,tab_hide_gongzai,tab_hide_chufang,tab_hide_jujia,tab_hide_jiajufu,tab_hide_gaodian,tab_hide_shipin,tab_hide_zhuomian,tab_hide_qingjie,tab_hide_zhipin,tab_hide_nvxie,tab_hide_fashi,tab_hide_shouna,tab_hide_baodai,tab_hide_other,home_hide_newuser_card,home_hide_maybe_like,search_hide_hotword,search_hide_discovery,search_hide_hotrank,mine_hide_newuser_card,zgc_hide_modules,gyp_hide_modules}, tag=1688净化
+http-response ^https?:\/\/acs\.m\.taobao\.com(?:\.[A-Za-z0-9.-]+)?\/gw\/mtop\.(?:taobao\.upp\.service\.gateway\/2\.0|alibaba\.cbu\.(?:rehoboam\.(?:getprotocol|taskinstance\.makedecision)|app\.(?:homepage\.(?:protocol|startup)|page\.protocol\.ssrgateway\/(?:1|2)\.0|workbench\.tpp))|alibaba\.(?:cybert\.getlayoutprotocols|wcs\.getpurecomponentdata)|1688\.(?:wirelesscenter\.recommend\.getpokerirecomcard|buyerservice\.promotion\.qomolangma\.card\.build|industry\.app\.homepage\.v5\.topcontrol)|relationrecommend\.wirelessrecommend\.recommend\/(?:1|2)\.0)\/ script-path=https://raw.githubusercontent.com/xingjiu29/1688/refs/heads/main/1688.js, requires-body=true, timeout=15, argument={home_hide_zgc,home_hide_gyp,tab_hide_maozi,tab_hide_shoushi,tab_hide_gongzai,tab_hide_chufang,tab_hide_jujia,tab_hide_jiajufu,tab_hide_gaodian,tab_hide_shipin,tab_hide_zhuomian,tab_hide_qingjie,tab_hide_zhipin,tab_hide_nvxie,tab_hide_fashi,tab_hide_shouna,tab_hide_baodai,tab_hide_other,home_hide_newuser_card,home_hide_doorway,home_hide_maybe_like,search_hide_hotword,search_hide_discovery,search_hide_hotrank,mine_hide_newuser_card,zgc_hide_modules,gyp_hide_modules}, tag=1688净化
 
 [MitM]
 hostname = *.gds.alibabadns.com, acs.m.taobao.com, amdc.m.taobao.com
