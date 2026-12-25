@@ -24,12 +24,12 @@ tab_hide_nvxie = switch, true, false, tag=首页-隐藏频道「女鞋」, desc=
 tab_hide_fashi = switch, true, false, tag=首页-隐藏频道「发饰/头饰」, desc=开启后移除首页频道栏「发饰/头饰」
 tab_hide_shouna = switch, true, false, tag=首页-隐藏频道「收纳防尘」, desc=开启后移除首页频道栏「收纳防尘」
 tab_hide_baodai = switch, true, false, tag=首页-隐藏频道「女士包袋」, desc=开启后移除首页频道栏「女士包袋」
-tab_hide_other = switch, true, false, tag=首页-隐藏其余动态频道, desc=开启后移除上述未列出的其他个性化推荐分类频道，保留「推荐」
+tab_hide_other = switch, true, false, tag=首页-隐藏其余动态频道, desc=开启后移除上述未列出的其他个性化推荐分类频道
 home_hide_newuser_card = switch, true, false, tag=首页-隐藏新人专享与0元拿样, desc=开启后移除首页「新人专享 / 0元拿样」卡片
 home_hide_doorway = switch, true, false, tag=首页-隐藏常逛频道, desc=开启后移除首页「常逛频道」（珠峰榜 / 哇噢定制 / 会员店）卡片
 home_hide_maybe_like = switch, true, false, tag=首页-隐藏信息流「你可能喜欢的」, desc=开启后移除首页商品流中穿插的「你可能喜欢的」四宫格卡片
 search_hide_hotword = switch, true, false, tag=搜索-隐藏搜索框滚动热词, desc=开启后移除首页、搜索页、找工厂与工业品搜索框内的默认滚动热词
-search_hide_discovery = switch, true, false, tag=搜索-隐藏搜索发现, desc=开启后移除搜索页「搜索发现」词条，保留历史搜索
+search_hide_discovery = switch, true, false, tag=搜索-隐藏搜索发现, desc=开启后移除搜索页「搜索发现」词条
 search_hide_hotrank = switch, true, false, tag=搜索-隐藏热搜榜单, desc=开启后移除搜索页底部「热搜榜单」及商机榜单卡片
 mine_hide_newuser_card = switch, true, false, tag=我的-隐藏新人专享限时福利, desc=开启后移除「我的」页中间的「新人专享 限时福利」横条
 zgc_hide_modules = switch, true, false, tag=找工厂-隐藏顶部金刚位与榜单, desc=开启后移除「找工厂」页顶部金刚位、哇噢定制/闪电拿样及金牌制造榜等卡片
@@ -44,6 +44,7 @@ AND,((PROTOCOL,QUIC),(OR,((IP-CIDR,59.82.0.0/16,no-resolve),(IP-CIDR,203.119.0.0
 AND,((DEST-PORT,443),(PROTOCOL,TCP),(NOT,((PROTOCOL,HTTPS))),(OR,((IP-CIDR,59.82.0.0/16,no-resolve),(IP-CIDR,203.119.0.0/16,no-resolve),(IP-CIDR,106.11.0.0/16,no-resolve),(IP-CIDR,140.205.0.0/16,no-resolve),(IP-CIDR,47.246.0.0/16,no-resolve)))),REJECT
 DOMAIN, dj.1688.com, REJECT
 DOMAIN, gm.mmstat.com, REJECT
+DOMAIN, s-gm.mmstat.com, REJECT
 DOMAIN, log.mmstat.com, REJECT
 DOMAIN, ali-ctf-req.cn-hangzhou.log.aliyuncs.com, REJECT
 DOMAIN, wireless-app-log.cn-hangzhou.log.aliyuncs.com, REJECT
